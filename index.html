@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VibePage: Snow, Sakura &amp; Cute Scroll Buddies for every website</title>
+  <meta name="description" content="Make every website cozy: falling snow, sakura petals, aurora lights and more, matching custom scrollbars and a cute Scroll Buddy that rides your scrollbar." />
+  <meta property="og:title" content="VibePage: give every website a vibe" />
+  <meta property="og:description" content="Ambient particles, matching scrollbars and a cute Scroll Buddy for every website. Free Chrome extension." />
+  <meta property="og:image" content="assets/icon.png" />
+  <link rel="icon" href="assets/icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/icon.png" alt="" />VibePage</a>
+      <div class="nav-links">
+        <a class="hide-sm" href="#features">Features</a>
+        <a class="hide-sm" href="#themes">Themes</a>
+        <a class="hide-sm" href="#cursors">Cursors</a>
+        <a class="btn btn-primary btn-sm" data-store href="#">Add to Chrome</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <img class="logo" src="assets/icon.png" alt="VibePage logo" />
+      <br />
+      <span class="eyebrow store-only">100% free · No account · No tracking</span>
+      <span class="eyebrow eyebrow-ok installed-only">✓ Installed! Open any website to see the magic 🎉</span>
+      <h1>Give every website<br /><span class="grad">a cozy vibe</span></h1>
+      <p class="lead">Falling snow, sakura petals, fireflies and aurora lights, a matching scrollbar, and a cute buddy that rides your scrollbar as you read.</p>
+      <div class="ctas">
+        <a class="btn btn-primary store-only" data-store href="#">Add to Chrome, it's free</a>
+        <a class="btn btn-ghost" href="#themes">See all themes</a>
+      </div>
+      <p class="fine">👉 Scroll this page and watch the penguin on the right.</p>
+    </div>
+  </header>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Small touches, big mood</h2>
+      <p class="sub">Works on every website. Click the toolbar icon to switch themes in one click.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">❄️</div>
+          <h3>Ambient particles</h3>
+          <p>Snow, sakura, autumn leaves, rain, fireflies and more drift softly over the page. They never block your clicks.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🎨</div>
+          <h3>Matching scrollbar</h3>
+          <p>Each theme restyles the scrollbar with its own gradient. Choose the width that suits you.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🐧</div>
+          <h3>Scroll Buddy</h3>
+          <p>A little mascot rides your scrollbar, wiggles as you scroll and celebrates at the end of the page. Click it to jump back to the top.</p>
+        </div>
+        <div class="card">
+          <div class="icon">⚡</div>
+          <h3>Light &amp; respectful</h3>
+          <p>Pauses when the tab is hidden, respects "reduce motion", and lets you tune density and speed.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔒</div>
+          <h3>Private by design</h3>
+          <p>No accounts, no analytics, no tracking. VibePage never reads what's on the pages you visit.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🎁</div>
+          <h3>Free, forever</h3>
+          <p>Every theme and every buddy is free. New seasonal drops are added over time, also free.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="alt">
+    <div class="wrap">
+      <h2>14 themes, more on the way</h2>
+      <p class="sub">All free. Switch in one click from the toolbar.</p>
+      <div id="themeList" class="themes"></div>
+
+      <h2 style="margin-top:70px">Meet the Scroll Buddies</h2>
+      <p class="sub">Pick a friend to keep you company while you read.</p>
+      <div id="buddyList" class="buddies"></div>
+    </div>
+  </section>
+
+
+  <section id="cursors" class="alt">
+    <div class="wrap">
+      <div class="promo">
+        <div>
+          <h3>🖱️ Complete the look with Cursor Studio</h3>
+          <p>Animated custom cursors that match your VibePage theme. From the same maker.</p>
+        </div>
+        <a class="btn btn-primary" data-cursor-studio href="#" target="_blank" rel="noopener">Get Cursor Studio</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <h2>FAQ</h2>
+      <p class="sub"></p>
+      <details>
+        <summary>Will it slow down my browser?</summary>
+        <p>No. Particles are drawn on one lightweight layer, pause when the tab is hidden, and you can lower the density anytime. Turn any effect off with one switch.</p>
+      </details>
+      <details>
+        <summary>Does it read my data?</summary>
+        <p>No. VibePage only draws effects on top of pages. It never reads page content or your browsing history. Read the <a href="privacy.html">privacy policy</a>.</p>
+      </details>
+      <details>
+        <summary>Is it really free?</summary>
+        <p>Yes. Every theme and every Scroll Buddy is free, with no account and no ads. If you love it, a ⭐⭐⭐⭐⭐ review on the Chrome Web Store helps a lot.</p>
+      </details>
+      <details>
+        <summary>Can I change my mouse cursor too?</summary>
+        <p>Yes, with <a data-cursor-studio href="#" target="_blank" rel="noopener">Cursor Studio</a>, our animated cursor extension. Each VibePage theme suggests a matching cursor in the popup.</p>
+      </details>
+      <details>
+        <summary>Need help?</summary>
+        <p>Email <a data-email href="#"></a>. We usually reply within 24 hours.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> VibePage by Pluong06</span>
+      <span><a href="privacy.html">Privacy</a><a data-cursor-studio href="#" target="_blank" rel="noopener">Cursor Studio</a><a data-email href="#">Contact</a><a data-kofi href="#" target="_blank" rel="noopener">☕ Buy me a coffee</a></span>
+    </div>
+  </footer>
+
+  <div id="siteBuddy" title="Back to top"><span>🐧</span></div>
+
+  <script>
+    // Theme & buddy gallery (keep in sync with ../themes.js)
+    const THEMES = [
+      ["❄️", "Winter Snow", "Cozy", "#0f172a,#38bdf8"],
+      ["🌸", "Sakura Breeze", "Kawaii", "#fbcfe8,#f472b6"],
+      ["🍂", "Autumn Cozy", "Warm", "#7c2d12,#f59e0b"],
+      ["✨", "Night Firefly", "Neon", "#1e1b4b,#8b5cf6"],
+      ["🌧️", "Cozy Rain", "Lo-Fi", "#1e293b,#64748b"],
+      ["🌠", "Starry Galaxy", "Space", "#090d24,#6366f1"],
+      ["💖", "Spring Hearts", "Cute", "#fda4af,#fb7185"],
+      ["🫧", "Ocean Bubbles", "Fresh", "#0e7490,#2dd4bf"],
+      ["🌌", "Aurora Lights", "Dreamy", "#022c22,#10b981,#8b5cf6", 1],
+      ["🏮", "Lunar Lanterns", "Tết", "#7f1d1d,#f59e0b", 1],
+      ["🎉", "Party Confetti", "Party", "#f472b6,#facc15,#38bdf8", 1],
+      ["💻", "Matrix Code", "Hacker", "#022c0a,#22c55e", 1],
+      ["🦋", "Butterfly Garden", "Nature", "#a7f3d0,#60a5fa", 1],
+      ["🔥", "Fire Embers", "Warm", "#1c0a00,#f97316", 1]
+    ];
+    const BUDDIES = [
+      ["🐧", "Pengu"], ["🐱", "Mochi"], ["🚀", "Rocket", 1], ["🦊", "Kitsu", 1], ["🐠", "Nemo", 1],
+      ["🐰", "Bun", 1], ["🦄", "Uni", 1], ["👻", "Boo", 1], ["🦖", "Rex", 1], ["🐝", "Buzz", 1]
+    ];
+    document.getElementById("themeList").innerHTML = THEMES.map(([e, n, t, c, pro]) =>
+      `<div class="theme"><span class="sw" style="background:linear-gradient(135deg,${c})">${e}</span><span>${n}<small>${t}</small></span></div>`
+    ).join("");
+    document.getElementById("buddyList").innerHTML = BUDDIES.map(([e, n, pro]) =>
+      `<div class="buddy"><span class="em">${e}</span><small>${n}</small></div>`
+    ).join("");
+  </script>
+  <script src="site-config.js"></script>
+</body>
+</html>
